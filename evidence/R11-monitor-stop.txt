@@ -1,0 +1,21 @@
+$ bash -c docker compose stop; bash scripts/monitor.sh; echo "exit-stop=$?"; docker compose start; bash scripts/monitor.sh; echo "exit-start=$?"
+ Container sysguard-logtools  Stopping
+ Container sysguard-logtools  Stopped
+=== Monitor sysguard-logtools @ 2026-12-06T20:54:58+07:00 ===
+Status : exited
+GAGAL: container tidak berjalan (status: exited)
+exit-stop=1
+ Container sysguard-logtools  Starting
+ Container sysguard-logtools  Started
+=== Monitor sysguard-logtools @ 2026-12-06T20:54:59+07:00 ===
+Status : running
+Limit  : Memory=268435456 NanoCpus=500000000
+--- docker stats ---
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT   MEM %     NET I/O      BLOCK I/O    PIDS
+48a76c1e2bad   sysguard-logtools   0.00%     1.375MiB / 256MiB   0.54%     646B / 84B   143kB / 0B   2
+--- docker logs (20 baris terakhir) ---
+sysguard-logtools siap pada 2026-12-06T12:39:56+00:00
+sysguard-logtools siap pada 2026-12-06T13:54:59+00:00
+STATUS: OK
+exit-start=0
+exit=0
