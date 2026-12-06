@@ -1,0 +1,3 @@
+$ bash -c cd data/archives && sha256sum -c logs-20261206-130655.tar.gz.sha256
+logs-20261206-130655.tar.gz: OK
+exit=0
