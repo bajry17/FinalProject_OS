@@ -1,0 +1,9 @@
+=== Monitor sysguard-logtools @ 2026-12-06T20:54:37+07:00 ===
+Status : running
+Limit  : Memory=268435456 NanoCpus=500000000
+--- docker stats ---
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O    PIDS
+48a76c1e2bad   sysguard-logtools   0.01%     2.859MiB / 256MiB   1.12%     1.44kB / 126B   7.4MB / 0B   2
+--- docker logs (20 baris terakhir) ---
+sysguard-logtools siap pada 2026-12-06T12:39:56+00:00
+STATUS: OK

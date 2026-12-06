@@ -1,0 +1,3 @@
+=== Monitor sysguard-logtools @ 2026-12-06T20:54:58+07:00 ===
+Status : exited
+GAGAL: container tidak berjalan (status: exited)
