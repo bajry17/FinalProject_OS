@@ -1,0 +1,4 @@
+$ ssh -i /home/flussshed/.ssh/sysguard_allowed -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new flussshed@127.0.0.1 id
+Warning: Permanently added '127.0.0.1' (ED25519) to the list of known hosts.
+uid=1000(flussshed) gid=1000(flussshed) groups=1000(flussshed),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),106(docker)
+exit=0
