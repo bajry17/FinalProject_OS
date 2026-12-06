@@ -1,0 +1,3 @@
+$ bash -c ls -l data/archives
+total 0
+exit=0

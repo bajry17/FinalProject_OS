@@ -1,0 +1,52 @@
+$ bash -c docker compose down && docker compose up -d --build
+ Container sysguard-logtools  Stopping
+ Container sysguard-logtools  Stopped
+ Container sysguard-logtools  Removing
+ Container sysguard-logtools  Removed
+ Network sysguard_sysguard-net  Removing
+ Network sysguard_sysguard-net  Removed
+time="2026-12-06T21:07:40+07:00" level=warning msg="Docker Compose is configured to build using Bake, but buildx isn't installed"
+#0 building with "default" instance using docker driver
+
+#1 [logtools internal] load build definition from Dockerfile
+#1 transferring dockerfile: 211B done
+#1 DONE 0.0s
+
+#2 [logtools internal] load metadata for docker.io/library/debian:bookworm-slim
+#2 DONE 1.8s
+
+#3 [logtools internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [logtools 1/3] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#4 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.0s done
+#4 DONE 0.0s
+
+#5 [logtools 2/3] RUN apt-get update  && apt-get install -y --no-install-recommends gawk  && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [logtools 3/3] WORKDIR /app
+#6 CACHED
+
+#7 [logtools] exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:023cad8a17f289b483f0e907104ff9f44e755167bcb0fb1b69cf9e0f3401762c done
+#7 exporting config sha256:9a9003701243362daf23b81fcfe63d291a318c36614657fab6b41cefc78ff76c done
+#7 exporting attestation manifest sha256:7785f97d143cc8683b09f7718ee204cf062bf9d9528b6db5465cfdb1ecb52c65 0.0s done
+#7 exporting manifest list sha256:276513735de835daa0fba03ad663bd3167bf9215be9485b4c72d05d9f46906bb
+#7 exporting manifest list sha256:276513735de835daa0fba03ad663bd3167bf9215be9485b4c72d05d9f46906bb 0.0s done
+#7 naming to docker.io/library/sysguard-logtools:1.0 done
+#7 unpacking to docker.io/library/sysguard-logtools:1.0 done
+#7 DONE 0.1s
+
+#8 [logtools] resolving provenance for metadata file
+#8 DONE 0.0s
+ logtools  Built
+ Network sysguard_sysguard-net  Creating
+ Network sysguard_sysguard-net  Created
+ Container sysguard-logtools  Creating
+ Container sysguard-logtools  Created
+ Container sysguard-logtools  Starting
+ Container sysguard-logtools  Started
+exit=0
