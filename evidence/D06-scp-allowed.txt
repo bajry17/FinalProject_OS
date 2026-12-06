@@ -1,0 +1,2 @@
+$ scp -i /home/flussshed/.ssh/sysguard_allowed -o IdentitiesOnly=yes /tmp/ssh-upload.log flussshed@127.0.0.1:/home/flussshed/FinalProject_OS/data/sample-logs/ssh-upload.log
+exit=0

@@ -1,0 +1,10 @@
+$ docker compose exec -T -e COLLECT_SRC=/folder/tidak/ada logtools bash /app/scripts/run-pipeline.sh
+2026-12-06T13:35:12 START generator
+Dibuat: /data/sample-logs/app.log (40 baris)
+Dibuat: /data/sample-logs/auth.log (40 baris)
+Dibuat: /data/sample-logs/system.log (40 baris)
+2026-12-06T13:35:13 OK    generator
+2026-12-06T13:35:13 START collector
+ERROR: folder sumber tidak ditemukan: /folder/tidak/ada
+2026-12-06T13:35:13 GAGAL collector -- pipeline dihentikan
+exit=1

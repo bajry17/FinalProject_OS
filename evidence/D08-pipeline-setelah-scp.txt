@@ -1,0 +1,25 @@
+$ docker compose exec -T logtools bash /app/scripts/run-pipeline.sh
+2026-12-06T13:48:25 START generator
+Dibuat: /data/sample-logs/app.log (40 baris)
+Dibuat: /data/sample-logs/auth.log (40 baris)
+Dibuat: /data/sample-logs/system.log (40 baris)
+2026-12-06T13:48:25 OK    generator
+2026-12-06T13:48:25 START collector
+2026-12-06T13:48:25 START collector sumber=/data/sample-logs output=/data/processed file=4
+2026-12-06T13:48:26 SELESAI total=121 INFO=58 WARN=35 ERROR=12 CRITICAL=16
+2026-12-06T13:48:26 OK    collector
+2026-12-06T13:48:26 START archiver
+Arsip dibuat : /data/archives/logs-20261206-134826.tar.gz
+Checksum     : /data/archives/logs-20261206-134826.tar.gz.sha256
+2026-12-06T13:48:26 OK    archiver
+2026-12-06T13:48:26 START integrity
+2026-12-06T13:48:26 logs-20261206-133512.tar.gz VALID
+2026-12-06T13:48:26 logs-20261206-134826.tar.gz VALID
+Ringkasan: 2 arsip diperiksa, 0 bermasalah
+2026-12-06T13:48:26 OK    integrity
+2026-12-06T13:48:26 PIPELINE SUKSES
+2026-12-06T13:48:26 summary   : /data/processed/summary.txt
+2026-12-06T13:48:26 arsip     : /data/archives/logs-20261206-134826.tar.gz
+2026-12-06T13:48:26 checksum  : /data/archives/logs-20261206-134826.tar.gz.sha256
+2026-12-06T13:48:26 integritas: /data/archives/integrity.log
+exit=0

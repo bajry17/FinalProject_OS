@@ -1,0 +1,21 @@
+$ sudo service ssh status
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; disabled; preset: enabled)
+     Active: active (running) since Sun 2026-12-06 20:41:24 WIB; 4s ago
+ Invocation: 2d266a838b6848de93a26ae7687a4a62
+TriggeredBy: ● ssh.socket
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+    Process: 11372 ExecStartPre=/usr/sbin/sshd -t (code=exited, status=0/SUCCESS)
+   Main PID: 11375 (sshd)
+      Tasks: 1 (limit: 9095)
+     Memory: 1.6M (peak: 2.2M)
+        CPU: 23ms
+     CGroup: /system.slice/ssh.service
+             └─11375 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+Dec 06 20:41:24 LAPTOP-IKVR1IA6 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 06 20:41:24 LAPTOP-IKVR1IA6 sshd[11375]: Server listening on 0.0.0.0 port 22.
+Dec 06 20:41:24 LAPTOP-IKVR1IA6 sshd[11375]: Server listening on :: port 22.
+Dec 06 20:41:24 LAPTOP-IKVR1IA6 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+exit=0
