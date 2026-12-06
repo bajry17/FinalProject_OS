@@ -1,0 +1,4 @@
+$ docker compose exec -T logtools bash /app/scripts/integrity-checker.sh -d /data/corruption-test
+2026-12-06T13:08:42 logs-20261206-130655.tar.gz CORRUPTED
+Ringkasan: 1 arsip diperiksa, 1 bermasalah
+exit=1

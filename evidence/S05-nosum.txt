@@ -1,0 +1,4 @@
+$ docker compose exec -T logtools bash -lc mkdir -p /tmp/nosum && cp /data/archives/logs-20261206-130655.tar.gz /tmp/nosum/ && bash /app/scripts/integrity-checker.sh -d /tmp/nosum
+2026-12-06T13:07:32 logs-20261206-130655.tar.gz MISSING_CHECKSUM
+Ringkasan: 1 arsip diperiksa, 1 bermasalah
+exit=1

@@ -1,0 +1,13 @@
+$ bash -c ls -l data/archives; A=$(ls data/archives/*.tar.gz | head -n1); echo "--- isi arsip"; tar -tzf "$A"; echo "--- checksum"; cat "$A.sha256"
+total 8
+-rw-rw-rw- 1 allisya2510501053 allisya2510501053 261 Dec  6 20:06 logs-20261206-130655.tar.gz
+-rw-rw-rw- 1 allisya2510501053 allisya2510501053  94 Dec  6 20:06 logs-20261206-130655.tar.gz.sha256
+--- isi arsip
+./
+./.gitkeep
+./INFO/
+./INFO/INFO.log
+./summary.txt
+--- checksum
+333048bb9c700557e60479195ac8ffcd8ea717b115cf71455f60a360099e4043  logs-20261206-130655.tar.gz
+exit=0

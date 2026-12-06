@@ -1,0 +1,4 @@
+$ docker compose exec -T logtools bash /app/scripts/log-archiver.sh -i /data/processed -o /data/archives
+Arsip dibuat : /data/archives/logs-20261206-130655.tar.gz
+Checksum     : /data/archives/logs-20261206-130655.tar.gz.sha256
+exit=0
