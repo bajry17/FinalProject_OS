@@ -1,0 +1,25 @@
+$ bash -c find data/sample-logs data/processed -maxdepth 2 -type f | sort; echo ---; cat data/processed/summary.txt; echo ---; cat data/processed/collector.log
+data/processed/.gitkeep
+data/processed/CRITICAL/CRITICAL.log
+data/processed/ERROR/ERROR.log
+data/processed/INFO/INFO.log
+data/processed/WARN/WARN.log
+data/processed/collector.log
+data/processed/summary.txt
+data/sample-logs/.gitkeep
+data/sample-logs/app.log
+data/sample-logs/auth.log
+data/sample-logs/system.log
+---
+Total baris      : 120
+INFO             : 58
+WARN             : 34
+ERROR            : 20
+CRITICAL         : 8
+Timestamp awal   : 2026-12-06T12:55:16
+Timestamp akhir  : 2026-12-06T12:58:31
+Jumlah file sumber: 3
+---
+2026-12-06T12:58:54 START collector sumber=/data/sample-logs output=/data/processed file=3
+2026-12-06T12:58:54 SELESAI total=120 INFO=58 WARN=34 ERROR=20 CRITICAL=8
+exit=0

@@ -1,0 +1,4 @@
+$ docker compose exec -T logtools bash /app/scripts/log-collector.sh -s /data/sample-logs -o /data/processed
+2026-12-06T12:58:54 START collector sumber=/data/sample-logs output=/data/processed file=3
+2026-12-06T12:58:54 SELESAI total=120 INFO=58 WARN=34 ERROR=20 CRITICAL=8
+exit=0
