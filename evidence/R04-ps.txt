@@ -1,0 +1,4 @@
+$ docker compose ps
+NAME                IMAGE                   COMMAND                  SERVICE    CREATED          STATUS          PORTS
+sysguard-logtools   sysguard-logtools:1.0   "bash -c 'echo sysgu…"   logtools   11 seconds ago   Up 11 seconds   
+exit=0

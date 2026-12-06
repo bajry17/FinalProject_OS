@@ -1,0 +1,4 @@
+$ docker stats --no-stream sysguard-logtools
+CONTAINER ID   NAME                CPU %     MEM USAGE / LIMIT   MEM %     NET I/O       BLOCK I/O     PIDS
+48a76c1e2bad   sysguard-logtools   0.01%     2.895MiB / 256MiB   1.13%     946B / 126B   4.55MB / 0B   2
+exit=0
